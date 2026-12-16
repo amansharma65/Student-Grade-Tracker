@@ -33,5 +33,9 @@ A console-based Student Grade Tracker developed using Core Java.
 3. Run StudentGradeTracker.java.
 4. Follow the console instructions.
 
+## Project Output
+![Student Grade Tracker Output
+(Student-Grade-Tracker-Output.png)
+
 ## Author
 Aman Kumar Sharma
